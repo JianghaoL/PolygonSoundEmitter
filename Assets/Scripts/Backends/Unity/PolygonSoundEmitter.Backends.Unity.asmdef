@@ -1,0 +1,16 @@
+{
+    "name": "PolygonSoundEmitter.Backends.Unity",
+    "rootNamespace": "",
+    "references": [
+        "PolygonSoundEmitter"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
